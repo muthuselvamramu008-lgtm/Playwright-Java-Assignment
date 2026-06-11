@@ -1,0 +1,9 @@
+<suite name="PlaywrightSuite">
+	<test name="All Tests">
+		<classes>
+			<class name="tests.TC01_CreateHumeeTest"/>
+			<class name="tests.TC02_ConversationTest"/>
+			<class name="tests.TC03_DeleteConversationTest"/>
+		</classes>
+	</test>
+</suite>

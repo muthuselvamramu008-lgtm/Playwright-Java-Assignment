@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-11T18:48:32 IST" name="PlaywrightSuite" finished-at="2026-06-11T18:57:51 IST" duration-ms="558650">
+    <groups>
+    </groups>
+    <test started-at="2026-06-11T18:48:32 IST" name="All Tests" finished-at="2026-06-11T18:57:51 IST" duration-ms="558650">
+      <class name="tests.TC02_ConversationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC02_ConversationTest@72035809]" started-at="2026-06-11T18:52:51 IST" name="setUp" finished-at="2026-06-11T18:52:52 IST" duration-ms="592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ConversationConnect()[pri:0, instance:tests.TC02_ConversationTest@72035809]" started-at="2026-06-11T18:52:52 IST" name="ConversationConnect" finished-at="2026-06-11T18:54:44 IST" duration-ms="112099" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConversationConnect -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TC02_ConversationTest@72035809]" started-at="2026-06-11T18:54:44 IST" name="tearDown" finished-at="2026-06-11T18:54:44 IST" duration-ms="297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TC02_ConversationTest -->
+      <class name="tests.TC01_CreateHumeeTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC01_CreateHumeeTest@54c5a2ff]" started-at="2026-06-11T18:48:32 IST" name="setUp" finished-at="2026-06-11T18:48:35 IST" duration-ms="2475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="createHumeeFlow()[pri:0, instance:tests.TC01_CreateHumeeTest@54c5a2ff]" started-at="2026-06-11T18:48:35 IST" name="createHumeeFlow" finished-at="2026-06-11T18:52:51 IST" duration-ms="255884" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createHumeeFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TC01_CreateHumeeTest@54c5a2ff]" started-at="2026-06-11T18:52:51 IST" name="tearDown" finished-at="2026-06-11T18:52:51 IST" duration-ms="692" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TC01_CreateHumeeTest -->
+      <class name="tests.TC03_DeleteConversationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC03_DeleteConversationTest@909217e]" started-at="2026-06-11T18:54:44 IST" name="setUp" finished-at="2026-06-11T18:54:45 IST" duration-ms="608" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="DeleteConversation()[pri:0, instance:tests.TC03_DeleteConversationTest@909217e]" started-at="2026-06-11T18:54:45 IST" name="DeleteConversation" finished-at="2026-06-11T18:57:50 IST" duration-ms="185198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DeleteConversation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TC03_DeleteConversationTest@909217e]" started-at="2026-06-11T18:57:50 IST" name="tearDown" finished-at="2026-06-11T18:57:51 IST" duration-ms="764" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TC03_DeleteConversationTest -->
+    </test> <!-- All Tests -->
+  </suite> <!-- PlaywrightSuite -->
+</testng-results>
